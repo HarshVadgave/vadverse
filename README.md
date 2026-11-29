@@ -21,7 +21,7 @@ A simple tool that helps students arrange their code and output screenshots into
 - Generate print-ready A4 PDFs.
 - Simple and easy-to-use interface.
 
-🔗 **[Explore CodePrint](YOUR_CODEPRINT_URL)**
+🔗 **[Explore CodePrint](https://harshvadgave.github.io/vadverse-codeprint/)**
 
 ### 2. Engineering Tools
 
